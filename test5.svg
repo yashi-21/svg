@@ -1,0 +1,47 @@
+<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+  <!-- 外枠の正方形 -->
+  <rect x="2" y="2" width="176" height="176" fill="limegreen" stroke="darkgreen" stroke-width="10" />
+  <!-- 外枠の正方形の左上 -->
+  <circle cx="0" cy="0" r="30" fill="darkgreen" />
+  <circle cx="0" cy="0" r="20" fill="white" />
+  <!-- 外枠の正方形の左下 -->
+  <circle cx="0" cy="180" r="30" fill="darkgreen" />
+  <circle cx="0" cy="180" r="20" fill="white" />
+  <!-- 外枠の正方形の右上 -->
+  <circle cx="180" cy="0" r="30" fill="darkgreen" />
+  <circle cx="180" cy="0" r="20" fill="white" />
+  <!-- 外枠の正方形の右下 -->
+  <circle cx="180" cy="180" r="30" fill="darkgreen" />
+  <circle cx="180" cy="180" r="20" fill="white" />
+  <!-- 外枠の円形 -->
+  <circle cx="90" cy="90" r="75" fill="darkgreen" stroke="olive" stroke-width="2" />
+  <!-- 内枠の円形 -->
+  <circle cx="90" cy="90" r="65" fill="green" stroke="olive" stroke-width="2" />
+
+  <!-- 上部横長電極 -->
+  <rect x="80" y="0" width="20" height="10" fill="none" stroke="white" stroke-width="2" />
+  <!-- 白点（上） -->
+  <circle cx="90" cy="10" r="4" fill="white" />
+
+  <!-- 左電極 -->
+  <rect x="0" y="80" width="10" height="20" fill="none" stroke="white" stroke-width="2" />
+  <!-- 白点（左） -->
+  <circle cx="10" cy="90" r="4" fill="white" />
+
+  <!-- 右電極 -->
+  <rect x="170" y="80" width="10" height="20" fill="none" stroke="white" stroke-width="2" />
+  <!-- 白点 -->
+  <circle cx="170" cy="90" r="4" fill="white" />
+
+  <!-- ジグザグ抵抗部分 -->
+  <polyline points="10,90 60,90 65,70 75,110 85,70 95,110 105,70 115,110 120,90 170,90" fill="none" stroke="white"
+    stroke-width="2" />
+
+  <!-- 抵抗値の表示 -->
+  <text x="90" y="130" font-size="20" fill="white" text-anchor="middle" font-family="Arial">1MΩ</text>
+
+  <!-- 下部横長電極 -->
+  <rect x="80" y="170" width="20" height="10" fill="none" stroke="white" stroke-width="2" />
+  <!-- 白点（下） -->
+  <circle cx="90" cy="170" r="4" fill="white" />
+</svg>
